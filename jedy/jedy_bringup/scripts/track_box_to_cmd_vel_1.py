@@ -31,6 +31,7 @@ class TrackBoxToCmdVel(Node):
         now = self.get_clock().now()
         rect_arrived = now - rclpy.time.Time.from_msg(self.rect.header.stamp)
 
+        cmd_vel.twist.angular.z = 0.5
         if rect_arrived.nanoseconds / 1e9 < 1.0:  # 最大1秒前の認識結果を利用
             if self.rect.rect.center.x < 320:
                 cmd_vel.twist.angular.z = 0.1

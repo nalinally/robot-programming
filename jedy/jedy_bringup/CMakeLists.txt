@@ -22,6 +22,7 @@ install(
   PROGRAMS
     scripts/track_box_to_cmd_vel_0.py
     scripts/track_box_to_cmd_vel_1.py
+    scripts/track_box_to_head_controller.py
     scripts/send_joint_position.py
     scripts/send_joint_position_action.py
     scripts/scan_frame_changer.py
